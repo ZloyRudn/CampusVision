@@ -1,0 +1,4 @@
+export const nodes=[
+{id:'entrance',name:'Entrance',floor:0,x:75,y:210},{id:'hall',name:'Main hall',floor:0,x:220,y:210},{id:'library',name:'Library',floor:0,x:220,y:75},{id:'cafe',name:'Cafe',floor:0,x:220,y:345},{id:'stairs0',name:'Stairs G',floor:0,x:390,y:210},{id:'lift0',name:'Elevator G',floor:0,x:520,y:210},
+{id:'stairs1',name:'Stairs 1',floor:1,x:390,y:210},{id:'lift1',name:'Elevator 1',floor:1,x:520,y:210},{id:'hall1',name:'First floor hall',floor:1,x:220,y:210},{id:'lab',name:'AI Lab',floor:1,x:220,y:75},{id:'room101',name:'Room 101',floor:1,x:220,y:345},{id:'office',name:'Student office',floor:1,x:75,y:210}];
+export const edges=[['entrance','hall',15],['hall','library',14],['hall','cafe',14],['hall','stairs0',17],['stairs0','lift0',13],['stairs0','stairs1',8,'stairs'],['lift0','lift1',20,'lift'],['lift1','stairs1',13],['stairs1','hall1',17],['hall1','lab',14],['hall1','room101',14],['hall1','office',15]];
